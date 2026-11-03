@@ -42,7 +42,7 @@ The subtitle can use `${itemName}` and `${itemCount}`.
 SUMMON <entity> [<x> <y> <z> [<nbt>]]
 ```
 
-Spawns the entity at the streamer, or at the given coordinates. Coordinates can be absolute or relative to the streamer, like `~ ~10 ~` for 10 blocks above. Write `~10`, not `~+10`: the summon command doesn't accept the `+`. The optional NBT is an SNBT compound:
+Spawns the entity at the streamer, or at the given coordinates. Coordinates can be absolute or relative to the streamer, like `~ ~10 ~` for 10 blocks above (`~+10` works too). The optional NBT is an SNBT compound:
 
 ```coffeescript
 SUMMON zombie ~ ~ ~+3 %{CustomName:"Bob",IsBaby:1b}%
